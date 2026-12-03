@@ -1,4 +1,4 @@
-# Explainable Health Insurance Claim Adjudication System
+# InsuMap:Explainable Health Insurance Claim Adjudication System
 
 [![CD Pipeline - Docker Push](https://github.com/Rajath-MS-2006/InsuranceClaims/actions/workflows/docker-push.yml/badge.svg)](https://github.com/Rajath-MS-2006/InsuranceClaims/actions/workflows/docker-push.yml)
 [![Setup for Render deployment](https://github.com/Rajath-MS-2006/InsuranceClaims/actions/workflows/render-deploy.yml/badge.svg)](https://github.com/Rajath-MS-2006/InsuranceClaims/actions/workflows/render-deploy.yml)
@@ -107,4 +107,4 @@ To enable these workflows, add these secrets to the GitHub repository:
 - `DOCKER_USERNAME`: Docker Hub username.
 - `DOCKER_PASSWORD`: Docker Hub password or access token.
 - `RENDER_API_KEY`: Render API key.
-- `RENDER_SERVICE_ID`: Render service ID.
+- `RENDER_SERVICE_ID`: Render Service ID.
